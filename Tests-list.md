@@ -9,7 +9,7 @@ All tests.
 | TD005 | testAddCheckChance | Y |
 | TD006 | testAddCheckChanceOfNullRecipe | Y |
 | TD007 | testInventoryReducedCorrectly | Y |
-| TD008 | testAddMakeCoffee | Y |
+| TD008 | testMakeCoffee | Y |
 | TD009 | testMoneyNotEnough | Y |
 | TD010 | testOverRecipes | Y |
 | TD011 | testAddExceedAmountOfRecipe | Y |
