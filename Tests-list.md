@@ -15,11 +15,11 @@ All tests.
 | TD011 | testAddExceedAmountOfRecipe | Y |
 | TD012 | testAddDuplicateRecipes | Y |
 | TD013 | testAddDuplicateRecipes2 | Y |
-| TD014 | testInValidRecipesException | -- |
+| TD014 | testInValidRecipesException | Y |
 | TD015 | testDeleteRecipe | Y |
 | TD016 | testDeleteNullRecipe | Y |
-| TD017 | testEditRecipe | -- |
-| TD018 | testEditNoRecipe | -- |
+| TD017 | testEditRecipe | Y |
+| TD018 | testEditNoRecipe | Y |
 | TD019 | testAddSugar1 | -- |
 | TD020 | testAddSugar2 | -- |
 | TD021 | testAddCoffee1 | -- |
