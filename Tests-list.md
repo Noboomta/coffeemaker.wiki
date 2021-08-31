@@ -7,7 +7,7 @@ All tests.
 | TD003 | testAddNormalInventory | Y |
 | TD004 | testAddCheckInventory | Y |
 | TD005 | testAddCheckChance | Y |
-| TD006 | testAddCheckChanceOfNullRecipe | -- |
+| TD006 | testAddCheckChanceOfNullRecipe | Y |
 | TD007 | testInventoryReducedCorrectly | Y |
 | TD008 | testAddMakeCoffee | Y |
 | TD009 | testMoneyNotEnough | Y |
