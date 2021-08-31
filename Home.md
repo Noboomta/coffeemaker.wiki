@@ -1,4 +1,4 @@
 Welcome to the coffeemaker wiki!
 
-Tests List <br>
+[[Tests list]] <br>
 Requirements Traceability Matric
