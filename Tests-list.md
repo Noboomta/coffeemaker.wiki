@@ -16,8 +16,8 @@ All tests.
 | TD012 | testAddDuplicateRecipes | Y |
 | TD013 | testAddDuplicateRecipes2 | Y |
 | TD014 | testInValidRecipesException | -- |
-| TD015 | testDeleteRecipe | -- |
-| TD016 | testDeleteNullRecipe | -- |
+| TD015 | testDeleteRecipe | Y |
+| TD016 | testDeleteNullRecipe | Y |
 | TD017 | testEditRecipe | -- |
 | TD018 | testEditNoRecipe | -- |
 | TD019 | testAddSugar1 | -- |
