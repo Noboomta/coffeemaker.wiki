@@ -1,11 +1,11 @@
 All tests.
 
 | Test ID | Test Name | Added |
-| -- | -- | -- |
-| TD001 | testAddInventory | -- |
-| TD002 | testAddInventoryException | -- |
-| TD003 | testAddNormalInventory | -- |
-| TD004 | testAddCheckInventory | -- |
+| -- | -- |:--: |
+| TD001 | testAddInventory | Y |
+| TD002 | testAddInventoryException | Y |
+| TD003 | testAddNormalInventory | Y |
+| TD004 | testAddCheckInventory | Y |
 | TD005 | testAddCheckChance | Y |
 | TD006 | testAddCheckChanceOfNullRecipe | -- |
 | TD007 | testInventoryReducedCorrectly | Y |
