@@ -29,3 +29,4 @@ All tests.
 | TD025 | testAddChocolate1 | Y |
 | TD026 | testAddChocolate2 | Y |
 | TD027 | testAddAllZero | Y |
+| TD028 | testIngredientsNotEnough | Y |
